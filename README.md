@@ -33,6 +33,6 @@ To interact with Discord's RPC, you need a Client ID:
 ### 2. Installation
 Clone the repository and install the dependencies:
 ```bash
-git clone [https://github.com/yourusername/ffxiv-discord-overlay.git](https://github.com/yourusername/ffxiv-discord-overlay.git)
-cd ffxiv-discord-overlay
+git clone [https://github.com/Yuniaght/ffxiv-raid-overlay/](https://github.com/Yuniaght/ffxiv-raid-overlay/)
+cd ffxiv-raid-overlay
 npm install
