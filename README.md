@@ -10,7 +10,7 @@ Unlike the standard Discord StreamKit, this overlay strictly limits visibility t
 * **Strict Whitelist:** Only the 8 players defined in your URL config will appear on screen. If a 9th person joins your Discord channel, the overlay completely ignores them, keeping your stream UI clean.
 * **FFXIV Native Aesthetic:** Uses specific role colors (Blue for Tanks, Green for Healers, Red for DPS) and applies native-style drop shadows and fonts when players speak.
 * **Zero Server Latency:** Connects directly to the user's local Discord client (`127.0.0.1:6463`) via WebSockets for instantaneous, lag-free visual updates.
-* **OBS Optimized:** Built with Nuxt 3 (SPA mode) and Tailwind CSS to be incredibly lightweight and consume minimal resources in OBS.
+* **OBS Optimized:** Built with Nuxt 4 (SPA mode) and Tailwind CSS to be incredibly lightweight and consume minimal resources in OBS.
 
 ## 🏗️ How It Works
 
