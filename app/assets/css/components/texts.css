@@ -1,0 +1,19 @@
+.tank {
+  @apply font-tank transition-all ease-in-out duration-200
+}
+
+.heal {
+  @apply font-heal transition-all ease-in-out duration-200
+}
+
+.dps {
+  @apply font-dps transition-all ease-in-out duration-200
+}
+
+.speaking {
+  @apply font-speaking text-shadow-[0px_0px_15px] text-shadow-amber-300 transition-all ease-in-out duration-200 absolute inset-0
+}
+
+.dohl {
+  @apply font-non-combat-job transition-all ease-in-out duration-200
+}

@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@import "./components/texts.css";
+
+@theme {
+  --font-tank: 'tanks', serif;
+  --font-heal: 'heal', serif;
+  --font-dps: 'dps', serif;
+  --font-non-combat-job: 'nonCombatJobs', serif;
+  --font-trajan-strokes: 'trajanStrokes', serif;
+  --font-trajan-full: 'trajanFull', serif;
+  --font-speaking: 'trajanSpeaking', serif;
+}

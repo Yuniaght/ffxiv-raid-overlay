@@ -1,0 +1,46 @@
+@font-face {
+  font-family: 'tanks';
+  font-weight: 400;
+  src: url('../fonts/TrajanColor-Concept.otf') format('opentype');
+  font-display: swap;
+  font-feature-settings: "ss09" 1;
+}
+
+@font-face {
+  font-family: 'heal';
+  font-weight: 400;
+  src: url('../fonts/TrajanColor-Concept.otf') format('opentype');
+  font-display: swap;
+  font-feature-settings: "ss08" 1;
+}
+
+@font-face {
+  font-family: 'dps';
+  font-weight: 400;
+  src: url('../fonts/TrajanColor-Concept.otf') format('opentype');
+  font-display: swap;
+  font-feature-settings: "ss06" 1;
+}
+
+@font-face {
+  font-family: 'nonCombatJobs';
+  src: url('../fonts/TrajanColor-Concept.otf') format('opentype');
+  font-feature-settings: "ss01" 1; 
+}
+
+@font-face {
+  font-family: 'trajanStrokes';
+  src: url('../fonts/TrajanColor-Concept.otf') format('opentype');
+  font-feature-settings: "ss19" 1; 
+}
+
+@font-face {
+  font-family: 'trajanFull';
+  src: url('../fonts/TrajanColor-Concept.otf') format('opentype');
+  font-feature-settings: "ss20" 1; 
+}
+
+@font-face {
+  font-family: 'trajanSpeaking';
+  src: url('../fonts/TrajanColor-Concept.otf') format('opentype');
+}
